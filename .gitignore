@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+*.swp
+
+# Temp/backup files
+*~
+*.bak
